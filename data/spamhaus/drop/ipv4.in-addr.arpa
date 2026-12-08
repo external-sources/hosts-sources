@@ -518,8 +518,6 @@
 20.0.224.92.64.rpz-client-ip	CNAME	rpz-drop.
 21.0.200.116.64.rpz-ip	CNAME	.
 21.0.200.116.64.rpz-client-ip	CNAME	rpz-drop.
-24.0.37.204.64.rpz-ip	CNAME	.
-24.0.37.204.64.rpz-client-ip	CNAME	rpz-drop.
 22.0.156.205.64.rpz-ip	CNAME	.
 22.0.156.205.64.rpz-client-ip	CNAME	rpz-drop.
 22.0.164.205.64.rpz-ip	CNAME	.
