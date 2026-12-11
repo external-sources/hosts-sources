@@ -1390,6 +1390,8 @@
 24.0.59.233.120.rpz-client-ip	CNAME	rpz-drop.
 24.0.35.14.121.rpz-ip	CNAME	.
 24.0.35.14.121.rpz-client-ip	CNAME	rpz-drop.
+19.0.224.127.121.rpz-ip	CNAME	.
+19.0.224.127.121.rpz-client-ip	CNAME	rpz-drop.
 24.0.233.127.121.rpz-ip	CNAME	.
 24.0.233.127.121.rpz-client-ip	CNAME	rpz-drop.
 24.0.236.234.121.rpz-ip	CNAME	.
