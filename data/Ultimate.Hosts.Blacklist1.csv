@@ -85616,7 +85616,6 @@ clickstream-killswitch-api.hd-personalization-prod.gcp.homedepot.com
 clickstream-killswitch.hd-personalization-prod.gcp.homedepot.com
 clickstream-producer-api.hd-personalization-prod.gcp.homedepot.com
 clickstream-producer.hd-personalization-prod.gcp.homedepot.com
-clickstream.cresendo.net
 clicktag.de
 clicktale.com
 clicktale.demdex.net
@@ -186424,6 +186423,7 @@ fb-ad-account-blocked-6d242.web.app
 fb-ad-account-restricted-b9ef3.web.app
 fb-ad-accounts-meta-c58a1.web.app
 fb-ad-restriction-case-7564.web.app
+fb-ad-violation-case-2415-125.web.app
 fb-ads-business.com
 fb-ads-helps-accounts.web.app
 fb-ads-manager.indoprimabionet.co.id
