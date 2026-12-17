@@ -46,6 +46,10 @@
 24.0.201.230.5.rpz-client-ip	CNAME	rpz-drop.
 24.0.63.231.5.rpz-ip	CNAME	.
 24.0.63.231.5.rpz-client-ip	CNAME	rpz-drop.
+24.0.19.247.9.rpz-ip	CNAME	.
+24.0.19.247.9.rpz-client-ip	CNAME	rpz-drop.
+24.0.26.247.9.rpz-ip	CNAME	.
+24.0.26.247.9.rpz-client-ip	CNAME	rpz-drop.
 20.0.32.128.14.rpz-ip	CNAME	.
 20.0.32.128.14.rpz-client-ip	CNAME	rpz-drop.
 21.0.48.128.14.rpz-ip	CNAME	.
@@ -134,6 +138,8 @@
 24.0.185.43.31.rpz-client-ip	CNAME	rpz-drop.
 23.0.52.56.31.rpz-ip	CNAME	.
 23.0.52.56.31.rpz-client-ip	CNAME	rpz-drop.
+24.0.54.56.31.rpz-ip	CNAME	.
+24.0.54.56.31.rpz-client-ip	CNAME	rpz-drop.
 24.0.184.57.31.rpz-ip	CNAME	.
 24.0.184.57.31.rpz-client-ip	CNAME	rpz-drop.
 24.0.185.57.31.rpz-ip	CNAME	.
@@ -536,6 +542,8 @@
 22.0.64.205.65.rpz-client-ip	CNAME	rpz-drop.
 21.0.208.216.65.rpz-ip	CNAME	.
 21.0.208.216.65.rpz-client-ip	CNAME	rpz-drop.
+24.0.59.6.66.rpz-ip	CNAME	.
+24.0.59.6.66.rpz-client-ip	CNAME	rpz-drop.
 24.0.225.198.66.rpz-ip	CNAME	.
 24.0.225.198.66.rpz-client-ip	CNAME	rpz-drop.
 20.0.208.219.67.rpz-ip	CNAME	.
@@ -648,6 +656,8 @@
 23.0.14.155.85.rpz-client-ip	CNAME	rpz-drop.
 24.0.149.158.85.rpz-ip	CNAME	.
 24.0.149.158.85.rpz-client-ip	CNAME	rpz-drop.
+23.0.68.193.85.rpz-ip	CNAME	.
+23.0.68.193.85.rpz-client-ip	CNAME	rpz-drop.
 24.0.26.203.85.rpz-ip	CNAME	.
 24.0.26.203.85.rpz-client-ip	CNAME	rpz-drop.
 24.0.46.203.85.rpz-ip	CNAME	.
@@ -2286,6 +2296,8 @@
 20.0.144.30.193.rpz-client-ip	CNAME	rpz-drop.
 24.0.241.30.193.rpz-ip	CNAME	.
 24.0.241.30.193.rpz-client-ip	CNAME	rpz-drop.
+24.0.6.31.193.rpz-ip	CNAME	.
+24.0.6.31.193.rpz-client-ip	CNAME	rpz-drop.
 23.0.66.32.193.rpz-ip	CNAME	.
 23.0.66.32.193.rpz-client-ip	CNAME	rpz-drop.
 24.0.162.32.193.rpz-ip	CNAME	.
@@ -2334,6 +2346,8 @@
 24.0.22.38.194.rpz-client-ip	CNAME	rpz-drop.
 23.0.60.41.194.rpz-ip	CNAME	.
 23.0.60.41.194.rpz-client-ip	CNAME	rpz-drop.
+24.0.248.60.194.rpz-ip	CNAME	.
+24.0.248.60.194.rpz-client-ip	CNAME	rpz-drop.
 22.0.244.62.194.rpz-ip	CNAME	.
 22.0.244.62.194.rpz-client-ip	CNAME	rpz-drop.
 24.0.250.85.194.rpz-ip	CNAME	.
