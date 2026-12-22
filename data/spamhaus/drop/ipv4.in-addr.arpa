@@ -1102,8 +1102,6 @@
 22.0.156.100.103.rpz-client-ip	CNAME	rpz-drop.
 24.0.85.101.103.rpz-ip	CNAME	.
 24.0.85.101.103.rpz-client-ip	CNAME	rpz-drop.
-22.0.236.102.103.rpz-ip	CNAME	.
-22.0.236.102.103.rpz-client-ip	CNAME	rpz-drop.
 21.0.0.104.103.rpz-ip	CNAME	.
 21.0.0.104.103.rpz-client-ip	CNAME	rpz-drop.
 22.0.160.106.103.rpz-ip	CNAME	.
