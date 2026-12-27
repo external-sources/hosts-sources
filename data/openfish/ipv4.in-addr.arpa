@@ -1,0 +1,6 @@
+32.9.155.202.chase.rpz-ip	CNAME	.
+32.9.155.202.chase.rpz-client-ip	CNAME	rpz-drop.
+32.116.47.38.login.rpz-ip	CNAME	.
+32.116.47.38.login.rpz-client-ip	CNAME	rpz-drop.
+32.9.155.202.securemechasus.rpz-ip	CNAME	.
+32.9.155.202.securemechasus.rpz-client-ip	CNAME	rpz-drop.
